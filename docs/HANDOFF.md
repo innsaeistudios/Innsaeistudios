@@ -71,3 +71,7 @@ npm run wire -- --config wire.config.json --dry-run
 ```
 
 Needs: Node, an ffmpeg with `prores_ks`, and Resolume 7.22+ with Wire.
+
+## Resolume plugin: `plugins/innsaei-gen/`
+
+`InnsaeiGen.dll` is an FFGL source plugin. Inside a clip slot you set prompt, model and options, check the price, generate on Higgsfield with your own API key, and the result plays in the slot as a keyed loop; a HAP Alpha `.mov` is saved too. See `plugins/innsaei-gen/README.md` for install, use and build. A prebuilt, untested DLL is in `plugins/innsaei-gen/dist/`. Tests: `plugins/innsaei-gen/tests/run_tests.sh`.
